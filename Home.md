@@ -42,8 +42,8 @@ Abaixo, as histórias planejadas inicialmente e as entregues ao final do projeto
 
 **Metodologia e Papéis:**
 O projeto foi conduzido utilizando a metodologia ágil Scrum adaptada para o contexto da disciplina.
-* **Product Owner (PO):** Bruno Giamatei Bertoco.
-* **Scrum Master / Dev Team:** Bruno Giamatei Bertoco.
+* **Dono do produto:** Bruno Giamatei Bertoco.
+* **Scrum Master / Dev:** Bruno Giamatei Bertoco.
 
 **Números do Projeto:** 
 ***Total de Sprints:** 4.
