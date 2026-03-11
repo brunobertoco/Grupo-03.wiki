@@ -153,7 +153,7 @@ Aplicamos o princípio de **Responsabilidade Única (SRP)** e o isolamento de co
 
 *Exemplo de trecho de código justificando a arquitetura*:
 
-```javascript
+javascript
 // A responsabilidade de filtrar os dados fica isolada, evitando requisições desnecessárias ao backend.
 const eventosFiltrados = eventos.filter((evento) => {
     const termoBusca = busca.toLowerCase();
