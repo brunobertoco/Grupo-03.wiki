@@ -171,6 +171,7 @@ Exemplo de trecho de código justificando o baixo acoplamento no Back-end:
 @RestController
 @RequestMapping("/api/eventos")
 public class EventoController {
+
     // A dependência é injetada automaticamente, garantindo baixo acoplamento
     @Autowired
     private EventoRepository eventoRepository;
