@@ -13,11 +13,11 @@ O Portal de Gestão de Eventos Esportivos é uma plataforma web desenvolvida par
 **Telas do Sistema:**
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/9084588c-a4a8-4b15-bdbf-366b0b9f7863" />
 
-<img width="1905" height="932" alt="image" src="https://github.com/user-attachments/assets/646da4ac-ba8b-4443-8e38-3c17d645450c" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/646da4ac-ba8b-4443-8e38-3c17d645450c" />
 
-<img width="1906" height="926" alt="image" src="https://github.com/user-attachments/assets/595bc954-69e2-4e0c-b259-06236cb8848e" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/595bc954-69e2-4e0c-b259-06236cb8848e" />
 
-<img width="1896" height="908" alt="image" src="https://github.com/user-attachments/assets/cf3d792d-373d-42e7-9d6f-392a2eda882a" />
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/cf3d792d-373d-42e7-9d6f-392a2eda882a" />
 
 
 ---
