@@ -54,13 +54,13 @@ O projeto foi conduzido utilizando a metodologia ágil **Scrum** adaptada para o
 
 Vou passar uma leve ideia de como foi realizado cada sprint e algumas problemas enfrentados.
 
-Sprint 1
+**Sprint 1**
 <img width="1636" height="163" alt="image" src="https://github.com/user-attachments/assets/454e1e72-59c4-4f46-8644-062eff9d4c3c" />
 <img width="1034" height="248" alt="image" src="https://github.com/user-attachments/assets/170cf0c0-608b-44a9-a880-0001f9c2ba7b" />
 
 Foi o inicio do projeto, apenas para determinar a linguagem e fazer os ajustes para o trabalho.
 
-Sprint 2
+**Sprint 2**
 <img width="1645" height="221" alt="image" src="https://github.com/user-attachments/assets/0940f21d-a843-44bb-8412-988a14c8b720" />
 
 Ja no sprint 2 foi feita o começo da implementação dos codigos, como a criação da tela de login e a integração com a API. 
@@ -73,7 +73,7 @@ Cadastro de Eventos
 
 <img width="1022" height="247" alt="image" src="https://github.com/user-attachments/assets/3e7691bd-e62d-4f79-adec-4c4b81167cc5" />
 
-Sprint 3
+**Sprint 3**
 <img width="1649" height="261" alt="image" src="https://github.com/user-attachments/assets/6dee69e0-f367-4fcf-8746-71feaf248397" />
 
 No sprint 3 foi ficando um pouco mais complicado a criação das requisições e dos metodos para fazer o painel de organizador, inscrição nos eventos e para visualizar agenda. Alem de ter que arrumar os erros que de responsividade.
@@ -90,7 +90,7 @@ Visualizar Agenda de Eventos
 
 <img width="736" height="217" alt="image" src="https://github.com/user-attachments/assets/4db4b596-c0a4-4548-8c0b-5fa5a53eadb3" />
 
-Sprint 4
+**Sprint 4**
 Grafico do burndown
 <img width="1634" height="458" alt="image" src="https://github.com/user-attachments/assets/57965407-24b8-46c7-8743-199c41527c2a" />
 
@@ -160,12 +160,12 @@ const eventosFiltrados = eventos.filter((evento) => {
         evento.titulo.toLowerCase().includes(termoBusca) || 
         evento.tipo.toLowerCase().includes(termoBusca)
     );
-});
+});'''
 
 Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de **Inversão de Controle (IoC) e Injeção de Dependência (DI)**. Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
 
 *Exemplo de trecho de código justificando o baixo acoplamento no Back-end:*
-java
+'''java
 @RestController
 @RequestMapping("/api/eventos")
 public class EventoController {
@@ -179,7 +179,7 @@ public class EventoController {
         // O controller delega a responsabilidade de busca para o Repository
         return eventoRepository.findAll();
     }
-}
+}'''
 
 
 ## 5. Conclusão
