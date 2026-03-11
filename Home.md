@@ -65,7 +65,12 @@ Sprint 2
 
 Ja no sprint 2 foi feita o começo da implementação dos codigos, como a criação da tela de login e a integração com a API. 
 
+Login no Site 
+
 <img width="1047" height="247" alt="image" src="https://github.com/user-attachments/assets/dced3856-472e-43ce-a2eb-35986352eb25" />
+
+Cadastro de Eventos
+
 <img width="1022" height="247" alt="image" src="https://github.com/user-attachments/assets/3e7691bd-e62d-4f79-adec-4c4b81167cc5" />
 
 Sprint 3
@@ -73,8 +78,16 @@ Sprint 3
 
 No sprint 3 foi ficando um pouco mais complicado a criação das requisições e dos metodos para fazer o painel de organizador, inscrição nos eventos e para visualizar agenda. Alem de ter que arrumar os erros que de responsividade.
 
+Painel do Organizador
+
 <img width="749" height="256" alt="image" src="https://github.com/user-attachments/assets/7e9bad3f-6c43-40ae-be7b-12f21eb1d613" />
+
+Incrição em eventos
+
 <img width="762" height="191" alt="image" src="https://github.com/user-attachments/assets/6563d8c4-e7ef-4426-b434-8ac73594cf57" />
+
+Visualizar Agenda de Eventos
+
 <img width="736" height="217" alt="image" src="https://github.com/user-attachments/assets/4db4b596-c0a4-4548-8c0b-5fa5a53eadb3" />
 
 Sprint 4
@@ -152,7 +165,7 @@ const eventosFiltrados = eventos.filter((evento) => {
 Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de **Inversão de Controle (IoC) e Injeção de Dependência (DI)**. Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
 
 *Exemplo de trecho de código justificando o baixo acoplamento no Back-end:*
-```java
+java
 @RestController
 @RequestMapping("/api/eventos")
 public class EventoController {
