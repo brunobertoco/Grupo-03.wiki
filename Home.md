@@ -4,7 +4,7 @@
 
 ---
 
-## 1. Introdução (Home)
+## 1. Introdução
 O Portal de Gestão de Eventos Esportivos é uma plataforma web desenvolvida para centralizar a divulgação e a gestão de passeios de ciclismo e corridas de rua, possuindo flexibilidade para diversos tipos de eventos. O sistema atua como uma ponte otimizada, conectando Organizadores (que publicam as provas) a Atletas (que buscam o calendário e gerenciam suas inscrições).
 
 **Motivação:** A escolha deste tema surgiu da dificuldade encontrada por atletas em localizar informações centralizadas sobre competições locais, somada à carência de ferramentas acessíveis para que pequenos organizadores gerenciem seus inscritos. O objetivo é facilitar o acesso aos eventos e aumentar a adesão do público, não se limitando apenas a corridas, mas permitindo qualquer modalidade à escolha do organizador.
