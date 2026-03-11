@@ -144,7 +144,8 @@ O servidor Java foi estruturado em três camadas principais de componentes:
 * **Repositories (`@Repository`):** Componentes de acesso a dados (Data Access Objects). Utilizando o `Spring Data JPA`, essas interfaces abstraem a complexidade do SQL, fornecendo métodos prontos para realizar as operações de CRUD no PostgreSQL.
 
 Diagrama de Pacotes demonstrando a Arquitetura em Camadas no Back-end (Spring Boot)
-<img width="447" height="714" alt="image" src="https://github.com/user-attachments/assets/f48c5140-6f02-4987-94f4-d8e9aa7c7f93" />
+
+<img width="648" height="585" alt="image" src="https://github.com/user-attachments/assets/522fe9a3-b87b-4fdd-a735-704f58d87ed4" />
 
 
 ### Princípios de Projeto e Código 
