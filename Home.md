@@ -153,7 +153,7 @@ Aplicamos o princípio de **Responsabilidade Única (SRP)** e o isolamento de co
 
 *Exemplo de trecho de código justificando a arquitetura*:
 
-javascript
+```javascript
 // A responsabilidade de filtrar os dados fica isolada, evitando requisições desnecessárias ao backend.
 const eventosFiltrados = eventos.filter((evento) => {
     const termoBusca = busca.toLowerCase();
@@ -162,6 +162,7 @@ const eventosFiltrados = eventos.filter((evento) => {
         evento.tipo.toLowerCase().includes(termoBusca)
     );
 });
+````
 
 Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de Inversão de Controle (IoC) e Injeção de Dependência (DI). Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
 
@@ -170,11 +171,9 @@ Exemplo de trecho de código justificando o baixo acoplamento no Back-end:
 @RestController
 @RequestMapping("/api/eventos")
 public class EventoController {
-
     // A dependência é injetada automaticamente, garantindo baixo acoplamento
     @Autowired
     private EventoRepository eventoRepository;
-
     @GetMapping
     public List<Evento> listarTodos() {
         // O controller delega a responsabilidade de busca para o Repository
