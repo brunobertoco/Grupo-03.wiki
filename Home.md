@@ -5,9 +5,9 @@
 ---
 
 ## 1. Introdução (Home)
-O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para centralizar a divulgação e gestão de passeios de bike e corridas de rua. O sistema atua como uma ponte otimizada, conectando Organizadores (que publicam provas) a Atletas (que buscam o calendário e gerenciam inscrições).
+O Portal de Gestão de Eventos Esportivos é uma plataforma web desenvolvida para centralizar a divulgação e a gestão de passeios de ciclismo e corridas de rua, possuindo flexibilidade para diversos tipos de eventos. O sistema atua como uma ponte otimizada, conectando Organizadores (que publicam as provas) a Atletas (que buscam o calendário e gerenciam suas inscrições).
 
-**Motivação:** A escolha deste tema se deu pela dificuldade logística real enfrentada por atletas amadores da região em encontrar informações centralizadas sobre competições locais, além da falta de ferramentas acessíveis para pequenos organizadores gerenciarem seus inscritos.
+**Motivação:** A escolha deste tema surgiu da dificuldade encontrada por atletas em localizar informações centralizadas sobre competições locais, somada à carência de ferramentas acessíveis para que pequenos organizadores gerenciem seus inscritos. O objetivo é facilitar o acesso aos eventos e aumentar a adesão do público, não se limitando apenas a corridas, mas permitindo qualquer modalidade à escolha do organizador.
 
 
 **Telas do Sistema:**
@@ -30,11 +30,9 @@ O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para central
 * **Segurança:** O sistema deve garantir que apenas usuários logados possam realizar inscrições.
 
 ### Histórias de Usuário (User Stories) 
-Essas foram as hitorias pensadas inicialmente.
+Abaixo, as histórias planejadas inicialmente e as entregues ao final do projeto:
 
 <img width="332" height="324" alt="image" src="https://github.com/user-attachments/assets/62ca1881-403f-4834-aa79-a4e83089e60d" />
-
-Essas foram a que foram entregues ao final 
 
 <img width="370" height="400" alt="image" src="https://github.com/user-attachments/assets/112e8960-5cec-41e2-85cc-34df7977c848" />
 
@@ -43,7 +41,7 @@ Essas foram a que foram entregues ao final
 ## 3. Gestão do Projeto
 
 **Metodologia e Papéis:**
-O projeto foi conduzido utilizando a metodologia ágil **Scrum** adaptada para o contexto da disciplina.
+O projeto foi conduzido utilizando a metodologia ágil Scrum adaptada para o contexto da disciplina.
 * **Product Owner (PO):** Bruno Giamatei Bertoco.
 * **Scrum Master / Dev Team:** Bruno Giamatei Bertoco.
 
@@ -52,18 +50,18 @@ O projeto foi conduzido utilizando a metodologia ágil **Scrum** adaptada para o
 * **Kick-off:** 19/12/2025.
 * **Histórias Cadastradas:** 10.
 
-Vou passar uma leve ideia de como foi realizado cada sprint e algumas problemas enfrentados.
+A seguir, apresento uma visão geral de cada sprint e os desafios enfrentados.
 
 **Sprint 1**
 <img width="1636" height="163" alt="image" src="https://github.com/user-attachments/assets/454e1e72-59c4-4f46-8644-062eff9d4c3c" />
 <img width="1034" height="248" alt="image" src="https://github.com/user-attachments/assets/170cf0c0-608b-44a9-a880-0001f9c2ba7b" />
 
-Foi o inicio do projeto, apenas para determinar a linguagem e fazer os ajustes para o trabalho.
+Fase inicial focada na definição da stack tecnológica e nos ajustes estruturais para o início do trabalho.
 
 **Sprint 2**
 <img width="1645" height="221" alt="image" src="https://github.com/user-attachments/assets/0940f21d-a843-44bb-8412-988a14c8b720" />
 
-Ja no sprint 2 foi feita o começo da implementação dos codigos, como a criação da tela de login e a integração com a API. 
+Início da implementação do código, incluindo a criação da tela de login e a integração inicial com a API.
 
 Login no Site 
 
@@ -76,7 +74,7 @@ Cadastro de Eventos
 **Sprint 3**
 <img width="1649" height="261" alt="image" src="https://github.com/user-attachments/assets/6dee69e0-f367-4fcf-8746-71feaf248397" />
 
-No sprint 3 foi ficando um pouco mais complicado a criação das requisições e dos metodos para fazer o painel de organizador, inscrição nos eventos e para visualizar agenda. Alem de ter que arrumar os erros que de responsividade.
+Nesta etapa, a complexidade aumentou com a criação de requisições e métodos para o painel do organizador, o fluxo de inscrição e a visualização da agenda. Além disso, foram realizados ajustes de responsividade na interface.
 
 Painel do Organizador
 
@@ -94,7 +92,9 @@ Visualizar Agenda de Eventos
 Grafico do burndown
 <img width="1634" height="458" alt="image" src="https://github.com/user-attachments/assets/57965407-24b8-46c7-8743-199c41527c2a" />
 
-Nesse sprint tive que mudar algumas coisas do sprint 3 e que seria usado no sprint 4, no caso algumas requisições nao estavam funcionando corretamente ao tentar fazer o cadastro nos eventos. Tive que mudar a ideia da galeria para uma barra de pesquisa de eventos, alem de ter que alterar a forma que o banco salvo os eventos e feedbacks.
+Nesta última sprint, foi necessário mudar funcionalidades da Sprint 3 que apresentaram falhas, especialmente em requisições de cadastro em eventos. A ideia inicial de uma "galeria" foi substituída por uma barra de pesquisa funcional. Além disso, houve alterações na persistência de dados para eventos e feedbacks.
+
+Durante o ciclo de desenvolvimento,percebi por meio de testes, que o perfil de Atleta possuía permissões excessivas. Assim, foi implementada uma divisão de acessos entre Organizador e Atleta para aumentar a segurança.
 
 <img width="1630" height="230" alt="image" src="https://github.com/user-attachments/assets/0550a799-a306-4a26-aa4f-f8fd39dff443" />
 
@@ -114,7 +114,6 @@ Pagina de suporte
 
 <img width="728" height="213" alt="image" src="https://github.com/user-attachments/assets/916a1093-b0fd-46f1-ac53-7a66224c31a5" />
 
-Dentro dos sprints tive que fazer alterações entre as funções ja criadas para tornar o projeto melhor, como a criação da barra de pesquisa da separação de quem teria acesso as informações. Isso So foi feito apos os testes e verificar que o Usuario (atleta) estava com mais acesso que deveria, assim fo feita uma divisão entre organizador e atleta.
 
 ---
 
