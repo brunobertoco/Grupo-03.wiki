@@ -152,6 +152,7 @@ Diagrama de Pacotes demonstrando a Arquitetura em Camadas no Back-end (Spring Bo
 Aplicamos o princípio de **Responsabilidade Única (SRP)** e o isolamento de componentes no React. Um exemplo disso é a filtragem inteligente no Frontend:
 
 *Exemplo de trecho de código justificando a arquitetura*:
+
 ```javascript
 // A responsabilidade de filtrar os dados fica isolada, evitando requisições desnecessárias ao backend.
 const eventosFiltrados = eventos.filter((evento) => {
@@ -160,12 +161,12 @@ const eventosFiltrados = eventos.filter((evento) => {
         evento.titulo.toLowerCase().includes(termoBusca) || 
         evento.tipo.toLowerCase().includes(termoBusca)
     );
-});```
+});
 
-Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de **Inversão de Controle (IoC) e Injeção de Dependência (DI)**. Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
+Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de Inversão de Controle (IoC) e Injeção de Dependência (DI). Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
 
-*Exemplo de trecho de código justificando o baixo acoplamento no Back-end:*
-'''java
+Exemplo de trecho de código justificando o baixo acoplamento no Back-end:
+
 @RestController
 @RequestMapping("/api/eventos")
 public class EventoController {
@@ -179,13 +180,13 @@ public class EventoController {
         // O controller delega a responsabilidade de busca para o Repository
         return eventoRepository.findAll();
     }
-}```
+}
 
 
 ## 5. Conclusão
 
-Ao longo do desenvolvimento o projeto sofreu diversas alterações de ideias, tanto na estrutura, codigo e visual. A cada sprint era um desafio novo para tentar juntar todas as partes, ver quais davam erros e tentar arrumar sem perder o desenvolvimento feito em outros sprints. 
+Ao longo do desenvolvimento o projeto sofreu diversas alterações de ideias, tanto na estrutura, código e visual. A cada sprint era um desafio novo para tentar juntar todas as partes, ver quais davam erros e tentar arrumar sem perder o desenvolvimento feito em outros sprints.
 
-Mas isso mostrou que nem sempre da pra manter o que foi feito, ao final do sprint 3 e 4 eu tive que realizar grandes alterações em entregas passadas para manter o codigo funcional, principalmente apos mudar a interação que seria realizada no projeto. 
+Mas isso mostrou que nem sempre dá pra manter o que foi feito. Ao final das sprints 3 e 4, eu tive que realizar grandes alterações em entregas passadas para manter o código funcional, principalmente após mudar a interação que seria realizada no projeto.
 
-Com isso mostrou que um planejamento bem feito faz dirença na hora do aperto e tambem faz com que a organização fique acima de tudo. 
+Isso mostrou que um planejamento bem feito faz a diferença na hora do aperto e também faz com que a organização fique acima de tudo.
