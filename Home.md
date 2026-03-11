@@ -12,8 +12,11 @@ O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para central
 
 **Telas do Sistema:**
 <img width="1913" height="931" alt="image" src="https://github.com/user-attachments/assets/9084588c-a4a8-4b15-bdbf-366b0b9f7863" />
+
 <img width="1905" height="932" alt="image" src="https://github.com/user-attachments/assets/646da4ac-ba8b-4443-8e38-3c17d645450c" />
+
 <img width="1906" height="926" alt="image" src="https://github.com/user-attachments/assets/595bc954-69e2-4e0c-b259-06236cb8848e" />
+
 <img width="1896" height="908" alt="image" src="https://github.com/user-attachments/assets/cf3d792d-373d-42e7-9d6f-392a2eda882a" />
 
 
@@ -28,8 +31,11 @@ O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para central
 
 ### Histórias de Usuário (User Stories) 
 Essas foram as hitorias pensadas inicialmente.
+
 <img width="332" height="324" alt="image" src="https://github.com/user-attachments/assets/62ca1881-403f-4834-aa79-a4e83089e60d" />
+
 Essas foram a que foram entregues ao final 
+
 <img width="370" height="400" alt="image" src="https://github.com/user-attachments/assets/112e8960-5cec-41e2-85cc-34df7977c848" />
 
 ---
@@ -80,15 +86,19 @@ Nesse sprint tive que mudar algumas coisas do sprint 3 e que seria usado no spri
 <img width="1630" height="230" alt="image" src="https://github.com/user-attachments/assets/0550a799-a306-4a26-aa4f-f8fd39dff443" />
 
 Cancelar Inscrição
+
 <img width="733" height="172" alt="image" src="https://github.com/user-attachments/assets/45b85511-ca4f-466e-a264-1792b981886a" />
 
 Barra de pesquisa
+
 <img width="745" height="167" alt="image" src="https://github.com/user-attachments/assets/daad1f0a-3358-4c68-b99d-b761c0d83b63" />
 
 Historico de Eventos
+
 <img width="749" height="173" alt="image" src="https://github.com/user-attachments/assets/03ce069d-bf48-4328-a158-3a4119a5988a" />
 
 Pagina de suporte
+
 <img width="728" height="213" alt="image" src="https://github.com/user-attachments/assets/916a1093-b0fd-46f1-ac53-7a66224c31a5" />
 
 Dentro dos sprints tive que fazer alterações entre as funções ja criadas para tornar o projeto melhor, como a criação da barra de pesquisa da separação de quem teria acesso as informações. Isso So foi feito apos os testes e verificar que o Usuario (atleta) estava com mais acesso que deveria, assim fo feita uma divisão entre organizador e atleta.
