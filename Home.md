@@ -1,76 +1,134 @@
-# 🏃‍♂️ Portal de Gestão de Eventos Esportivos
+#  Portal de Gestão de Eventos Esportivos
 
 > Documentação do Trabalho Final da disciplina de Processo de Desenvolvimento de Software (PDS) - Sistemas de Informação (UFU).
 
 ---
 
 ## 1. Introdução (Home)
-[cite_start]O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para centralizar a divulgação e gestão de passeios de bike e corridas de rua[cite: 30]. O sistema atua como uma ponte otimizada, conectando Organizadores (que publicam provas) a Atletas (que buscam o calendário e gerenciam inscrições).
+O **Portal de Gestão de Eventos Esportivos** é uma plataforma web para centralizar a divulgação e gestão de passeios de bike e corridas de rua. O sistema atua como uma ponte otimizada, conectando Organizadores (que publicam provas) a Atletas (que buscam o calendário e gerenciam inscrições).
 
-[cite_start]**Motivação:** A escolha deste tema se deu pela dificuldade logística real enfrentada por atletas amadores da região em encontrar informações centralizadas sobre competições locais, além da falta de ferramentas acessíveis para pequenos organizadores gerenciarem seus inscritos[cite: 31].
+**Motivação:** A escolha deste tema se deu pela dificuldade logística real enfrentada por atletas amadores da região em encontrar informações centralizadas sobre competições locais, além da falta de ferramentas acessíveis para pequenos organizadores gerenciarem seus inscritos.
 
-[cite_start]*(DICA DA PROFESSORA: Insira aqui a Logo do seu sistema para enriquecer a identidade visual)* [cite: 33, 34]
 
 **Telas do Sistema:**
-[cite_start]*(Insira prints do sistema funcionando aqui: Tela Home, Tela de Cadastro, Agenda, etc)* [cite: 32]
+<img width="1913" height="931" alt="image" src="https://github.com/user-attachments/assets/9084588c-a4a8-4b15-bdbf-366b0b9f7863" />
+<img width="1905" height="932" alt="image" src="https://github.com/user-attachments/assets/646da4ac-ba8b-4443-8e38-3c17d645450c" />
+<img width="1906" height="926" alt="image" src="https://github.com/user-attachments/assets/595bc954-69e2-4e0c-b259-06236cb8848e" />
+<img width="1896" height="908" alt="image" src="https://github.com/user-attachments/assets/cf3d792d-373d-42e7-9d6f-392a2eda882a" />
+
 
 ---
 
 ## 2. Requisitos
 
-### [cite_start]Requisitos Não-Funcionais [cite: 37]
-* [cite_start]**Arquitetura:** O sistema deve possuir interface gráfica (frontend) e backend orientado a objetos[cite: 14, 15].
+### Requisitos Não-Funcionais
+* **Arquitetura:** O sistema deve possuir interface gráfica (frontend) e backend orientado a objetos.
 * **Desempenho:** A busca de eventos na agenda deve ocorrer em tempo real no frontend.
 * **Segurança:** O sistema deve garantir que apenas usuários logados possam realizar inscrições.
 
-### [cite_start]Histórias de Usuário (User Stories) [cite: 36]
-[cite_start]Abaixo estão as histórias cadastradas no backlog, com seus respectivos status de entrega[cite: 38]:
-1. **[US01]** Como visitante, quero visualizar a agenda de provas para conhecer os eventos. [cite_start]*(Status: Entregue)* [cite: 38]
-2. **[US02]** Como usuário, quero me cadastrar como Atleta ou Organizador para acessar recursos restritos. [cite_start]*(Status: Entregue)* [cite: 38]
-3. **[US03]** Como atleta, quero me inscrever em uma prova para garantir minha vaga. [cite_start]*(Status: Entregue)* [cite: 38]
-4. **[US04]** Como atleta, quero visualizar meu histórico e cancelar inscrições. [cite_start]*(Status: Entregue)* [cite: 38]
-5. **[US05]** Como organizador, quero criar novos eventos com data, local e modalidade. [cite_start]*(Status: Entregue)* [cite: 38]
-6. **[US06]** Como organizador, quero ver a lista de inscritos nas provas que criei. [cite_start]*(Status: Entregue)* [cite: 38]
-7. **[US07]** Como organizador, quero poder excluir eventos cancelados. [cite_start]*(Status: Entregue)* [cite: 38]
-8. **[US08]** Como usuário, quero enviar feedback pelo sistema para a administração. [cite_start]*(Status: Entregue)* [cite: 38]
+### Histórias de Usuário (User Stories) 
+Essas foram as hitorias pensadas inicialmente.
+<img width="332" height="324" alt="image" src="https://github.com/user-attachments/assets/62ca1881-403f-4834-aa79-a4e83089e60d" />
+Essas foram a que foram entregues ao final 
+<img width="370" height="400" alt="image" src="https://github.com/user-attachments/assets/112e8960-5cec-41e2-85cc-34df7977c848" />
 
 ---
 
 ## 3. Gestão do Projeto
 
 **Metodologia e Papéis:**
-[cite_start]O projeto foi conduzido utilizando a metodologia ágil **Scrum** adaptada para o contexto da disciplina[cite: 21].
-* [cite_start]**Product Owner (PO):** Bruno Giamatei Bertoco[cite: 42].
-* [cite_start]**Scrum Master / Dev Team:** Bruno Giamatei Bertoco[cite: 41].
+O projeto foi conduzido utilizando a metodologia ágil **Scrum** adaptada para o contexto da disciplina.
+* **Product Owner (PO):** Bruno Giamatei Bertoco.
+* **Scrum Master / Dev Team:** Bruno Giamatei Bertoco.
 
-[cite_start]**Números do Projeto:** [cite: 43]
-* [cite_start]**Total de Sprints:** 4[cite: 83].
-* [cite_start]**Kick-off:** 19/12/2025[cite: 24].
-* [cite_start]**Histórias Cadastradas:** 8[cite: 81].
+**Números do Projeto:** 
+***Total de Sprints:** 4.
+* **Kick-off:** 19/12/2025.
+* **Histórias Cadastradas:** 10.
 
-[cite_start]*(INSIRA AQUI: Prints do Jira mostrando gráficos burndown, Scrum Board e relatórios quantitativos)* [cite: 43, 46]
+Vou passar uma leve ideia de como foi realizado cada sprint e algumas problemas enfrentados.
 
-[cite_start]**Planejado vs. Executado & Transbordos:** [cite: 44, 45]
-[cite_start]*(Escreva aqui um breve parágrafo discutindo se houve tarefas que não deram tempo de terminar em uma Sprint e precisaram pular para a próxima - os "transbordos". Compare o backlog que você imaginou no início com o que realmente foi entregue no final)*[cite: 44, 45].
+Sprint 1
+<img width="1636" height="163" alt="image" src="https://github.com/user-attachments/assets/454e1e72-59c4-4f46-8644-062eff9d4c3c" />
+<img width="1034" height="248" alt="image" src="https://github.com/user-attachments/assets/170cf0c0-608b-44a9-a880-0001f9c2ba7b" />
 
-[cite_start]*(INSIRA AQUI: Imagem do Backlog Inicial e do Backlog Final exportados do Jira)* [cite: 45, 46]
+Foi o inicio do projeto, apenas para determinar a linguagem e fazer os ajustes para o trabalho.
+
+Sprint 2
+<img width="1645" height="221" alt="image" src="https://github.com/user-attachments/assets/0940f21d-a843-44bb-8412-988a14c8b720" />
+
+Ja no sprint 2 foi feita o começo da implementação dos codigos, como a criação da tela de login e a integração com a API. 
+
+<img width="1047" height="247" alt="image" src="https://github.com/user-attachments/assets/dced3856-472e-43ce-a2eb-35986352eb25" />
+<img width="1022" height="247" alt="image" src="https://github.com/user-attachments/assets/3e7691bd-e62d-4f79-adec-4c4b81167cc5" />
+
+Sprint 3
+<img width="1649" height="261" alt="image" src="https://github.com/user-attachments/assets/6dee69e0-f367-4fcf-8746-71feaf248397" />
+
+No sprint 3 foi ficando um pouco mais complicado a criação das requisições e dos metodos para fazer o painel de organizador, inscrição nos eventos e para visualizar agenda. Alem de ter que arrumar os erros que de responsividade.
+
+<img width="749" height="256" alt="image" src="https://github.com/user-attachments/assets/7e9bad3f-6c43-40ae-be7b-12f21eb1d613" />
+<img width="762" height="191" alt="image" src="https://github.com/user-attachments/assets/6563d8c4-e7ef-4426-b434-8ac73594cf57" />
+<img width="736" height="217" alt="image" src="https://github.com/user-attachments/assets/4db4b596-c0a4-4548-8c0b-5fa5a53eadb3" />
+
+Sprint 4
+Grafico do burndown
+<img width="1634" height="458" alt="image" src="https://github.com/user-attachments/assets/57965407-24b8-46c7-8743-199c41527c2a" />
+
+Nesse sprint tive que mudar algumas coisas do sprint 3 e que seria usado no sprint 4, no caso algumas requisições nao estavam funcionando corretamente ao tentar fazer o cadastro nos eventos. Tive que mudar a ideia da galeria para uma barra de pesquisa de eventos, alem de ter que alterar a forma que o banco salvo os eventos e feedbacks.
+
+<img width="1630" height="230" alt="image" src="https://github.com/user-attachments/assets/0550a799-a306-4a26-aa4f-f8fd39dff443" />
+
+Cancelar Inscrição
+<img width="733" height="172" alt="image" src="https://github.com/user-attachments/assets/45b85511-ca4f-466e-a264-1792b981886a" />
+
+Barra de pesquisa
+<img width="745" height="167" alt="image" src="https://github.com/user-attachments/assets/daad1f0a-3358-4c68-b99d-b761c0d83b63" />
+
+Historico de Eventos
+<img width="749" height="173" alt="image" src="https://github.com/user-attachments/assets/03ce069d-bf48-4328-a158-3a4119a5988a" />
+
+Pagina de suporte
+<img width="728" height="213" alt="image" src="https://github.com/user-attachments/assets/916a1093-b0fd-46f1-ac53-7a66224c31a5" />
+
+Dentro dos sprints tive que fazer alterações entre as funções ja criadas para tornar o projeto melhor, como a criação da barra de pesquisa da separação de quem teria acesso as informações. Isso So foi feito apos os testes e verificar que o Usuario (atleta) estava com mais acesso que deveria, assim fo feita uma divisão entre organizador e atleta.
 
 ---
 
 ## 4. Análise e Projeto do Software
 
-### [cite_start]Projeto Arquitetural [cite: 48]
-O sistema adota uma arquitetura em 3 camadas (Frontend, Backend e Banco de Dados), isolando a interface do usuário das regras de negócio.
-[cite_start]*(INSIRA AQUI: O diagrama de arquitetura do seu sistema)* [cite: 49]
+### Projeto Arquitetural
 
-### [cite_start]Projeto de Componentes [cite: 50]
-O backend em Spring Boot foi estruturado utilizando o padrão MVC (Model, View/Controller, Repository).
-[cite_start]*(INSIRA AQUI: Pelo menos um diagrama UML. Pode ser Diagrama de Classes, Componentes ou Pacotes)* [cite: 51]
+O sistema foi projetado sob o modelo de **Arquitetura em Três Camadas**. Essa decisão arquitetural foi tomada para garantir a separação de responsabilidades, facilitando a manutenção, a escalabilidade. A estrutura está dividida da seguinte forma:
 
-### [cite_start]Princípios de Projeto e Código [cite: 53]
+1. **Camada de Apresentação (Frontend):** Desenvolvida em React.js, atua como uma Single Page Application (SPA). Sua única responsabilidade é gerenciar a interface do usuário e capturar as interações, enviando requisições assíncronas (via Axios) para o servidor, sem reter regras de negócio complexas.
+2. **Camada de Aplicação (Backend):** Construída com Java e Spring Boot, atua como o "cérebro" do sistema (API RESTful). Ela recebe as requisições HTTP do Frontend, aplica as regras de negócio, valida as permissões de usuário e coordena a leitura e escrita de dados.
+3. **Camada de Dados (Database):** Utiliza o PostgreSQL para garantir a persistência, integridade e o relacionamento seguro das informações (ACID). Esta camada é completamente blindada do mundo externo, sendo acessada de forma exclusiva e segura apenas pelo Backend através do Spring Data JPA.
+
+<img width="1096" height="142" alt="image" src="https://github.com/user-attachments/assets/efb97b58-b87c-47d2-9228-450b06e08002" />
+
+
+### Projeto de Componentes
+
+A divisão dos componentes ocorreu da seguinte forma:
+
+**1. Componentes de Front-end (React.js)**
+A interface do usuário foi dividida em componentes de páginas (`Home.jsx`, `Agenda.jsx`, `CadastroEvento.jsx`, `Feedback.jsx`) e componentes de roteamento. A comunicação com o servidor é isolada através da biblioteca Axios, que atua como um componente de serviço para chamadas HTTP.
+
+**2. Componentes de Back-end (Spring Boot)**
+O servidor Java foi estruturado em três camadas principais de componentes:
+* **Controllers (`@RestController`):** Componentes de interface de comunicação (ex: `EventoController`, `AuthController`). São responsáveis por interceptar as requisições HTTP do Front-end, validar as entradas e retornar as respostas em formato JSON.
+* **Models / Entities (`@Entity`):** Componentes de domínio (ex: `Evento`, `Usuario`, `Suporte`). Representam as regras de negócio puras e o mapeamento objeto-relacional (ORM) direto com as tabelas do banco de dados.
+* **Repositories (`@Repository`):** Componentes de acesso a dados (Data Access Objects). Utilizando o `Spring Data JPA`, essas interfaces abstraem a complexidade do SQL, fornecendo métodos prontos para realizar as operações de CRUD no PostgreSQL.
+
+Diagrama de Pacotes demonstrando a Arquitetura em Camadas no Back-end (Spring Boot)
+<img width="447" height="714" alt="image" src="https://github.com/user-attachments/assets/f48c5140-6f02-4987-94f4-d8e9aa7c7f93" />
+
+
+### Princípios de Projeto e Código 
 Aplicamos o princípio de **Responsabilidade Única (SRP)** e o isolamento de componentes no React. Um exemplo disso é a filtragem inteligente no Frontend:
 
-[cite_start]*(Exemplo de trecho de código justificando a arquitetura)*[cite: 54]:
+*Exemplo de trecho de código justificando a arquitetura*:
 ```javascript
 // A responsabilidade de filtrar os dados fica isolada, evitando requisições desnecessárias ao backend.
 const eventosFiltrados = eventos.filter((evento) => {
@@ -80,3 +138,31 @@ const eventosFiltrados = eventos.filter((evento) => {
         evento.tipo.toLowerCase().includes(termoBusca)
     );
 });
+
+Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de **Inversão de Controle (IoC) e Injeção de Dependência (DI)**. Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
+
+*Exemplo de trecho de código justificando o baixo acoplamento no Back-end:*
+```java
+@RestController
+@RequestMapping("/api/eventos")
+public class EventoController {
+
+    // A dependência é injetada automaticamente, garantindo baixo acoplamento
+    @Autowired
+    private EventoRepository eventoRepository;
+
+    @GetMapping
+    public List<Evento> listarTodos() {
+        // O controller delega a responsabilidade de busca para o Repository
+        return eventoRepository.findAll();
+    }
+}
+
+
+## 5. Conclusão
+
+Ao longo do desenvolvimento o projeto sofreu diversas alterações de ideias, tanto na estrutura, codigo e visual. A cada sprint era um desafio novo para tentar juntar todas as partes, ver quais davam erros e tentar arrumar sem perder o desenvolvimento feito em outros sprints. 
+
+Mas isso mostrou que nem sempre da pra manter o que foi feito, ao final do sprint 3 e 4 eu tive que realizar grandes alterações em entregas passadas para manter o codigo funcional, principalmente apos mudar a interação que seria realizada no projeto. 
+
+Com isso mostrou que um planejamento bem feito faz dirença na hora do aperto e tambem faz com que a organização fique acima de tudo. 
