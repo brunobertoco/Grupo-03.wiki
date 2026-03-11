@@ -160,7 +160,7 @@ const eventosFiltrados = eventos.filter((evento) => {
         evento.titulo.toLowerCase().includes(termoBusca) || 
         evento.tipo.toLowerCase().includes(termoBusca)
     );
-});'''
+});```
 
 Além do Front-end, o Back-end em Spring Boot foi construído utilizando o princípio de **Inversão de Controle (IoC) e Injeção de Dependência (DI)**. Em vez de a classe instanciar suas próprias dependências manualmente, o próprio framework (Spring Container) se encarrega de injetar os repositórios nos controladores.
 
@@ -179,7 +179,7 @@ public class EventoController {
         // O controller delega a responsabilidade de busca para o Repository
         return eventoRepository.findAll();
     }
-}'''
+}```
 
 
 ## 5. Conclusão
